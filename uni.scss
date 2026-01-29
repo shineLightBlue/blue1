@@ -1,0 +1,46 @@
+/**
+ * 全局SCSS变量
+ * 用于统一管理颜色、字体等样式
+ */
+
+// 主题色
+$primary-color: #e94560;
+$secondary-color: #00d9ff;
+$success-color: #27ae60;
+$warning-color: #f39c12;
+$danger-color: #e74c3c;
+
+// 背景色
+$bg-dark: #1a1a2e;
+$bg-darker: #16213e;
+$bg-darkest: #0f3460;
+
+// 文字颜色
+$text-primary: #ffffff;
+$text-secondary: #888888;
+$text-muted: #666666;
+
+// 边框颜色
+$border-color: rgba(255, 255, 255, 0.1);
+$border-color-light: rgba(255, 255, 255, 0.05);
+
+// 圆角
+$border-radius-sm: 8rpx;
+$border-radius: 16rpx;
+$border-radius-lg: 20rpx;
+$border-radius-round: 40rpx;
+
+// 字体大小
+$font-size-xs: 22rpx;
+$font-size-sm: 24rpx;
+$font-size-base: 28rpx;
+$font-size-lg: 32rpx;
+$font-size-xl: 40rpx;
+
+// 间距
+$spacing-xs: 8rpx;
+$spacing-sm: 12rpx;
+$spacing-base: 16rpx;
+$spacing-lg: 24rpx;
+$spacing-xl: 32rpx;
+

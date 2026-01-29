@@ -1,0 +1,2606 @@
+[BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=82, 实际=2d at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 3 个包: (3) [124, 267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 3 / 10 次) at utils/bleFileTransfer.js:1004
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 3 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 124 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 23 72 ea 9e 83 04 00 7c 00 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 35 00 01 01 1c 00 01 02 1c 00 07 80 aa 23 72 ea 9e 83 04 00 7c 00 00 00 34 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 3052370369, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 124 offset= 129580 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 36 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 82 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 37 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 f5 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=4, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 4 / 10 次) at utils/bleFileTransfer.js:1004
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 38 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 84 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 39 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 f7 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=4c, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 5 / 10 次) at utils/bleFileTransfer.js:1004
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 3a 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 86 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 3b 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 f9 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=aa, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 6 / 10 次) at utils/bleFileTransfer.js:1004
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 3c 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 88 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 3d 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 fb at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=f2, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 7 / 10 次) at utils/bleFileTransfer.js:1004
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 3e 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 8a at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 3f 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 fd at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=3c, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 8 / 10 次) at utils/bleFileTransfer.js:1004
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 40 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 8c at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 41 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 ff at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=9a, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 9 / 10 次) at utils/bleFileTransfer.js:1004
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 42 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 8e at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 43 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 01 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=e4, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 10 / 10 次) at utils/bleFileTransfer.js:1004
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 44 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 90 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 45 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 03 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=42, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:938
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:998
+uni.api.esm.js:502 [BLEFileTransfer] 重试次数已用完 ( 10 / 10 )，停止重试 at utils/bleFileTransfer.js:1013
+uni.api.esm.js:502 [BLEFileTransfer] 缺失的包: (2) [267, 268] at utils/bleFileTransfer.js:1014
+uni.api.esm.js:502 [BLEManager] 文件传输错误: {code: "RESEND_FAILED", message: "补发失败，仍有 2 个包未收到", missingPackets: Array(2)} at utils/bleManager.js:183   [01:38:49.921]ble send=180-0
+7F 5C 8A 0C 31 7F F3 7D D4 CF 68 4B 41 07 90 BD 
+3D 42 6F 52 D4 FC 56 33 E0 E2 46 B2 B3 93 70 21 
+85 35 CF 7F 0E 38 6A CB 83 52 EF 98 00 00 00 00 
+00 00 00 4B 41 02 90 57 C2 1B 56 B0 E0 E2 C0 4D 
+58 61 34 5B 61 FF BC 55 4F 8B F1 D6 D3 28 FC AA 
+71 A6 E6 78 D3 C2 ED 5F 30 00 00 4B 41 08 90 57 
+5F 33 FB 84 CF AE 47 A9 17 93 EF 0E 01 87 42 61 
+9A F6 BE 66 A4 92 6D 55 71 DF 28 00 00 00 00 00 
+00 00 00 4B 41 06 90 57 C1 55 09 7E 43 88 7B 93 
+73 00 60 28 99 A7 A9 C5 EE 69 24 EF 91 C8 60 8C 
+22 50 61 00 8D 00 00 00 00 00 00 4B 41 07 8F CA 
+ED C8 C5 DF 
+[01:38:49.929]ble send=180-0
+4E C4 1E 8A F7 DC 46 0A DF 07 33 DA A3 F8 EF E1 
+A8 E4 06 34 09 C3 90 28 00 00 00 00 00 00 00 4B 
+41 05 8F CA ED 3A F3 B1 8D 87 A5 3C B0 1C 78 2E 
+4F 8A 63 B3 53 B1 42 55 AC 38 9D 63 D9 41 6D 1D 
+BB 80 00 00 00 00 00 4B 41 07 8F CB 00 32 16 E9 
+F8 B6 BD 87 3E 35 1F D6 77 2F B8 71 85 CF C2 37 
+FE 77 DA 48 8D 19 44 A0 00 00 00 00 00 00 00 4B 
+41 08 8F 9A 76 1F D8 B5 39 62 1D A9 7B 7E D5 53 
+60 14 31 F5 AE F6 2F 1D 01 1A D3 D6 3D FC 70 00 
+00 00 00 00 00 00 00 4B 41 05 8F 3B BA E4 F3 E6 
+34 14 2E 2D CC 6D 5F 8A 36 FD 4F 66 79 5A D7 3A 
+34 65 7E 1F 
+[01:38:49.936]ble send=180-0
+C2 22 E6 D4 E3 80 00 00 00 00 00 4B 41 07 8F 2A 
+2D A8 CA ED 72 54 63 28 E0 80 EA 6E 74 61 96 4F 
+B5 BC A6 08 CE BB 59 63 62 BB 4F 40 00 00 00 00 
+00 00 00 4B 41 05 8E AE 7D 6E 6C 44 2B 78 C7 E0 
+DB 98 08 47 B5 6A 7E 48 37 83 FD A0 91 3F F1 B8 
+1E 6F 18 BD 9C CE 00 00 00 00 00 4B 41 03 8E BF 
+7C 63 C4 E0 6F F2 7A BC 09 3E 7D F4 91 0C 61 1A 
+8E AB 80 46 FB E3 69 57 1C 1D 93 BD 99 18 90 10 
+00 00 00 4B 41 03 8F 3B 42 46 B9 3A 50 0B 48 A6 
+EB C2 DE DD A1 96 8C 76 11 47 22 5C F8 E6 E7 A9 
+2B 99 80 4C 65 46 9A 40 00 00 00 4B 41 00 8F 63 
+F8 8E 37 7E 
+[01:38:49.945]ble send=179-0
+E6 20 EF 18 39 49 C6 13 90 FA 7D F9 43 94 95 60 
+BC F0 38 26 2B 31 22 29 38 57 9D C4 82 95 80 4B 
+41 06 8F D9 A0 6F 50 71 DD 1A 6C A9 18 95 80 48 
+32 E5 AA 09 3C D8 8B 2C 95 34 F3 F8 D6 14 F6 5B 
+12 00 00 00 00 00 00 4B 41 04 8F AB 57 2D 61 E7 
+2E 55 69 44 ED AB 9D 09 85 7A 14 F7 21 0E 16 C3 
+30 49 5B 8A 95 7B AF 07 BA 35 94 00 00 00 00 4B 
+41 05 8F 2B 35 2F 94 4C 01 53 CC C8 D8 A8 A8 40 
+7F 95 91 EE 50 7A B0 9C FD 70 D1 68 C7 2C 8A 72 
+0A AC 00 00 00 00 00 4F 67 67 53 00 04 00 72 9C 
+00 00 00 00 00 22 51 00 00 67 00 00 00 9E EA 15 
+AB 00 F3 
+[01:38:50.002]ble send=30-0
+55 12 0D 00 7F 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 58 70 5A 00 C8 00 24 42 
+[01:38:51.032]ble send=30-0
+55 12 0D 00 80 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 5E 74 5A 00 C8 00 24 4D 
+[01:38:52.062]ble send=30-0
+55 12 0D 00 81 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 64 78 5A 00 C8 00 24 58 
+[01:38:52.342]ble_rec:29
+55 10 0C 00 2D 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 9A 4A 3D 03 83 04 00 7B 00 00 00 32 
+[01:38:52.350]补发file_num:123
+7B 00 00 00 
+[01:38:52.370]state = BLE_FILESEND_SEND_FILE_REC
+[01:38:52.400]rec_num:123-128535-1045
+[01:38:52.405]ble send=180-0
+55 11 27 04 2D 00 01 02 1C 00 01 01 1C 00 07 80 
+AA AB 67 4A 18 83 1F 04 7B 00 00 00 17 F6 01 00 
+15 04 89 BB A6 50 3C 66 57 3D 67 A6 07 A8 D6 39 
+94 D6 71 BA 16 DD 90 6D D3 00 00 00 00 4B 41 07 
+8E 21 35 95 7E 7D 00 85 93 AA D3 13 AD 59 B8 47 
+CD A1 D7 FD 96 6B 71 F0 4F DB 25 D7 F4 22 00 00 
+00 00 00 00 00 4B 41 01 8D 98 E6 9B CA BE 24 55 
+7F C9 90 C2 B1 87 69 5B DE A9 EB 66 6B 35 9E 09 
+80 31 82 B4 EB F9 1D A3 DE F6 1E C6 00 4B 41 00 
+8D 96 2F F4 E1 CE 03 7D 88 09 BF 06 47 59 1B B4 
+9C B6 93 A5 43 AD 2D 34 D2 FD A3 33 BA 76 B7 31 
+36 1D 47 A2 
+[01:38:52.412]ble send=180-0
+DA 4B 41 03 8D 96 19 4E E1 FA 80 63 36 87 00 7D 
+A3 DF 9F 9C 51 38 8F 73 08 31 F4 B6 2C 35 42 BD 
+2A E0 20 A2 92 F0 00 00 00 4B 41 05 8D A9 80 65 
+7E C9 B2 26 B2 DB 56 34 62 59 5C FA 35 4C 3D AE 
+0D 72 32 08 91 F6 B1 BC 22 8A 42 60 00 00 00 00 
+00 4B 41 09 8D F4 CF 6E 69 78 E6 5A 5E 0F CC DF 
+3D 56 D0 11 26 CC 2E 27 B0 63 C9 F1 4B 6C B5 40 
+00 00 00 00 00 00 00 00 00 4B 41 06 8D 96 2F 9D 
+E1 73 96 A6 DB B2 A4 98 70 11 5A F4 24 54 22 99 
+C7 8F E3 0D 8F B6 0D F3 4C 0A 80 00 00 00 00 00 
+00 4B 41 00 8D 0B B6 50 96 77 38 9C 88 16 E2 71 
+6A 3E 82 CB 
+[01:38:52.420]ble send=180-0
+63 A0 F6 41 07 16 66 A7 88 5F 08 18 19 30 34 88 
+8E 37 33 A0 8F 4B 41 03 8D 0B BC 52 A1 52 49 3F 
+38 D7 51 C0 85 19 57 6F 36 0B E7 80 78 59 96 A3 
+6C 65 F5 4D 75 43 95 59 B5 A0 00 00 00 4B 41 06 
+8E 21 36 4A 3C 3F B4 BF 17 FE A2 A4 A4 1A 08 9E 
+3E 66 E6 FA 8C CF 14 D4 60 F4 0E 26 1B AB 30 00 
+00 00 00 00 00 4B 41 06 8D 96 2C 1D 13 2A AF 40 
+EF 68 67 7E A8 3C 11 D5 4F 4A 16 23 BC 17 89 02 
+55 F1 13 E4 36 9F 4A 00 00 00 00 00 00 4B 41 06 
+39 DE 40 4B DD 7C 46 57 AC 60 D5 54 8C EA EF 74 
+46 21 55 D7 63 69 E5 C2 83 82 A3 92 05 EE 60 00 
+00 00 00 00 
+[01:38:52.427]ble send=180-0
+00 4B 41 05 82 79 67 CD 37 50 7C 7E BE E2 FB 9C 
+50 61 F7 77 59 5F DE 09 F1 BE 5C 0E 98 71 B1 F1 
+A7 98 CD C0 00 00 00 00 00 4F 67 67 53 00 00 80 
+07 2D 00 00 00 00 00 22 51 00 00 20 00 00 00 CF 
+52 05 27 6A 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 4B 41 
+08 90 19 9E 
+[01:38:52.435]ble send=180-0
+D1 47 96 94 2C E7 0A A8 81 38 36 EF 59 3A B0 34 
+88 72 63 59 1D D7 92 B8 5A F8 00 00 00 00 00 00 
+00 00 4B 41 0B 8D 96 64 F4 38 F9 83 EC 8D 91 EE 
+9E A3 C3 53 FE 8F 6E 3A AE 2F 33 FD 91 65 C0 00 
+00 00 00 00 00 00 00 00 00 00 4B 41 01 8C F5 52 
+B9 3E 3B 74 C0 4E 84 B3 C3 A6 62 88 A3 98 A0 5E 
+66 3D 21 03 5A AC B1 BC DC 78 A6 EA 71 9F B8 FC 
+20 00 4B 41 00 90 15 4D A7 42 AF 52 BD 37 6A 56 
+14 A7 29 B8 DF 62 88 68 F5 71 AD 2C F1 64 89 50 
+77 97 57 18 5B D0 E9 02 73 68 4B 41 07 39 AA B0 
+81 42 23 3D 1A AB 9C D5 E2 32 A3 5C 96 B4 F3 5C 
+6A 42 B7 79 
+[01:38:52.443]ble send=180-0
+AA 97 2A 3F 0E C1 50 00 00 00 00 00 00 00 4B 41 
+05 39 C0 F3 8E 99 91 6C 2F D0 C7 76 14 CE DD A4 
+CD 86 EE 4B EF 51 58 47 73 CB 46 50 79 8F 79 97 
+48 00 00 00 00 00 4B 41 02 8D 0B 79 10 9C 70 1B 
+8D 92 B4 13 B0 16 06 8A 2D 26 EE 18 56 B3 30 B5 
+FA 1B A2 41 15 B3 64 97 86 CD D0 E0 00 00 4B 41 
+05 39 C0 E0 7E 84 69 16 B5 D5 F1 99 B3 38 12 AA 
+CF E1 7C 12 A5 41 43 24 35 9D 9E 5D 23 B9 42 E6 
+7C 00 00 00 00 00 4B 41 06 39 C0 F3 8E DC D6 F0 
+E9 0F DE 62 76 07 54 9B D4 46 BB DF 7F BE A1 E5 
+97 98 67 20 6C 70 FB 90 00 00 00 00 00 00 4B 41 
+00 8D 0B DF 
+[01:38:53.092]ble send=30-0
+55 12 0D 00 82 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 6A 7C 5A 00 C8 00 24 63 
+[01:38:53.392]ble_rec:29
+55 10 0C 00 2E 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 23 72 EA 9E 83 04 00 7C 00 00 00 2D 
+[01:38:53.400]补发file_num:124
+7C 00 00 00 
+[01:38:53.420]state = BLE_FILESEND_SEND_FILE_REC
+[01:38:53.450]rec_num:124-129580-1045
+[01:38:53.454]ble send=180-0
+55 11 27 04 2E 00 01 02 1C 00 01 01 1C 00 07 80 
+AA C1 79 EF B5 83 1F 04 7C 00 00 00 2C FA 01 00 
+15 04 F5 DF 64 DE AA 2E B5 1D B3 32 45 BF BE BD 
+58 4F D0 4D 5B 70 61 7D 22 C0 1E 5E 89 04 AA 66 
+FC BA B7 08 20 4B 41 07 8D BF C8 7D 86 91 8A 59 
+E9 61 86 E6 97 AC 80 AB 69 AA C8 F0 5A A5 9E C6 
+A8 61 F7 62 49 06 00 00 00 00 00 00 00 4B 41 01 
+8D 1E BD 3D 10 D6 84 4F D1 C4 3D D9 E1 98 31 52 
+31 3C E2 DA 1F 95 CF 68 28 85 2C 75 A1 35 A3 24 
+90 CB FA CC 00 4B 41 00 8D 6A 2E 76 BA D2 3A CD 
+C6 C5 85 77 94 8E 7C 67 FD FA 8A 38 D8 B3 AE BD 
+44 0A 6C 2E 
+[01:38:53.463]ble send=180-0
+F6 4D 3B F5 70 89 AA 28 B8 4B 41 03 8D 0B B4 2A 
+49 3B 1B D0 29 A0 34 0B E6 4A 79 4E 6E 83 86 FD 
+F7 07 41 FD 90 BE DA 65 54 81 F9 C2 21 E0 00 00 
+00 4B 41 00 8D 0B A4 EC 3E 96 30 CA F8 EE A8 56 
+66 59 87 03 00 44 CC F2 B3 F4 19 1F CA 9D 2F 19 
+29 18 1F 86 AE 3C 65 15 E0 4B 41 03 8D 0B 8F F5 
+06 6F FF 21 0D D1 44 7C 01 65 00 14 59 CF 84 6D 
+2E C5 A3 E3 3F B1 0E A3 9E 37 85 83 F8 2A 00 00 
+00 4B 41 05 39 C4 DB A2 A2 F5 70 A2 5C 1B 80 19 
+E2 C3 BB 63 EA AF 63 C4 35 AE 19 44 29 53 08 03 
+1B 8A A2 80 00 00 00 00 00 4B 41 08 39 AA B1 29 
+D6 C6 FE A4 
+[01:38:53.471]ble send=180-0
+52 8B 39 7F 78 0A C8 92 67 E2 D3 9F 33 ED 96 1C 
+B5 DA A4 37 80 00 00 00 00 00 00 00 00 4B 41 01 
+8C AA 34 FD 8B C0 32 41 C6 01 F8 77 70 52 AD 7E 
+63 A5 9F D1 77 95 61 EC D6 A2 3D 50 BA C8 F4 4D 
+5B 13 92 E0 00 4B 41 04 39 C0 6B 0E 8D 68 DF 85 
+13 59 F7 07 D5 6B 3B 6A 13 21 CD EE 51 CF B4 AC 
+88 76 6F A4 CD 5D 62 79 80 00 00 00 00 4B 41 07 
+39 C0 F6 C0 5B FA 5C 77 62 A2 BD 1B 87 4D 5A 59 
+E1 80 9A 8F 74 32 59 D3 88 68 A7 48 64 60 00 00 
+00 00 00 00 00 4B 41 08 8D 0B A8 D6 0F 95 86 DF 
+0E 2E 09 63 3D 32 12 E8 ED E4 52 63 1B 78 9B 89 
+4E 10 A7 43 
+[01:38:53.480]ble send=180-0
+CE 00 00 00 00 00 00 00 00 4B 41 04 39 C4 DE 5D 
+6A CD DE 15 A8 D6 71 63 7A 0E CC F0 54 79 E9 BD 
+9F BB 82 05 93 FE EB CB D2 C9 8E 0B 68 00 00 00 
+00 4B 41 02 39 C0 6B 69 AC 43 67 9D DF 82 A1 8E 
+0D 3C E1 5F 43 E5 16 AA 21 7A 3A 30 2C D0 F1 E8 
+9C B7 3B 63 D5 99 B5 00 00 4B 41 01 8D 34 FB 9F 
+D1 6D 1F F5 B2 61 F8 B3 87 04 6F DC 73 7D B1 22 
+DD 63 DA 72 79 C3 00 2A 37 62 0F 6D 43 44 3B 40 
+00 4B 41 03 8D 96 B5 DF 23 6D F2 9F 0D 90 0D 88 
+DC 6F 46 AC 6B 57 F1 3F 9A BE A5 E6 56 3D 70 D2 
+04 EE 94 9E 8A F6 00 00 00 4B 41 08 3A 91 4C B6 
+56 A5 B1 3B 
+[01:38:53.488]ble send=180-0
+15 87 D0 16 2E 51 B0 0B 6E BB 11 67 07 BC 9F 2F 
+5C 5C 8B 85 F8 00 00 00 00 00 00 00 00 4B 41 05 
+39 C0 F3 5E 25 7F F6 6E 59 C0 22 EF C6 B2 81 24 
+31 FE 82 DA E1 D1 54 71 30 0A C2 28 19 D6 0A 2E 
+00 00 00 00 00 4B 01 8D 38 17 93 BA 3B B2 71 3A 
+A9 19 27 D0 5F DD 1F 26 29 AC 8C 74 D5 DC 91 A8 
+27 EB 1A 01 FF 75 B6 83 B4 D5 D3 72 B0 4B 41 09 
+8E 08 F0 C2 FC C0 4C 89 AA E6 E5 F5 A8 5F D0 A7 
+2D A2 C9 9E 97 12 54 C6 13 9A EA 10 00 00 00 00 
+00 00 00 00 00 4B 41 05 8D 96 68 BB E9 F1 2D 4C 
+15 0C 88 71 A2 89 79 BF 85 C5 FA D5 55 E8 6B 16 
+6F 4A 78 EF 
+[01:38:53.496]ble send=180-0
+C9 1A AB 60 00 00 00 00 00 4B 41 0B 3A 95 17 8A 
+6D 51 D5 A1 62 F7 E4 78 2E 9C 14 62 5E D2 BF 84 
+A5 5C C5 05 08 D8 00 00 00 00 00 00 00 00 00 00 
+00 4B 41 0B 39 C0 6B 0F 1F 48 B4 8D F1 EB 48 16 
+1B F7 FA EF C7 38 21 D9 27 D0 D6 41 52 24 00 00 
+00 00 00 00 00 00 00 00 00 4B 41 08 39 C0 6A 46 
+5C E6 8D 2A 6E E2 F4 08 E3 99 BA E6 7D 9B 2A A8 
+C8 22 9A 29 21 A8 D6 21 80 00 00 00 00 00 00 00 
+00 4B 41 06 39 C4 DB 99 FC B1 2A C4 9D B3 5A B6 
+54 A7 01 C3 80 10 ED EE 3D D5 FE 2C 0F 9B E5 61 
+3A 9F 40 00 00 00 00 00 00 4B 41 07 39 C0 6D 17 
+27 D3 5F 98 
+[01:38:54.120]ble send=30-0
+55 12 0D 00 83 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 70 80 5A 00 C8 00 24 6E 
+[01:38:54.391]ble_rec:29
+55 10 0C 00 2F 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 7B 
+[01:38:54.400]补发file_num:267
+0B 01 00 00 
+[01:38:54.410]state = BLE_FILESEND_SEND_FILE_REC
+[01:38:54.440]rec_num:267-279015-1045
+[01:38:54.444]ble send=180-0
+55 11 27 04 2F 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:38:54.453]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:38:54.460]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:38:54.468]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:38:54.476]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:38:54.483]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 DE 
+[01:38:55.150]ble send=30-0
+55 12 0D 00 84 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 76 84 5A 00 C8 00 24 79 
+[01:38:56.180]ble send=30-0
+55 12 0D 00 85 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 7C 88 5A 00 C8 00 24 84 
+[01:38:56.392]ble_rec:29
+55 10 0C 00 30 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 EE 
+[01:38:56.400]补发file_num:268
+0C 01 00 00 
+[01:38:56.420]state = BLE_FILESEND_SEND_FILE_REC
+[01:38:56.450]rec_num:268-280060-1045
+[01:38:56.454]ble send=180-0
+55 11 27 04 30 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:38:56.462]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:38:56.470]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:38:56.478]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:38:56.486]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:38:56.494]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 33 
+[01:38:57.210]ble send=30-0
+55 12 0D 00 86 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 82 8C 5A 00 C8 00 24 8F 
+[01:38:58.241]ble send=30-0
+55 12 0D 00 87 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 88 90 5A 00 C8 00 24 9A 
+[01:38:58.941]ble_rec:29
+55 10 0C 00 31 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 9A 4A 3D 03 83 04 00 7B 00 00 00 36 
+[01:38:58.950]补发file_num:123
+7B 00 00 00 
+[01:38:58.970]state = BLE_FILESEND_SEND_FILE_REC
+[01:38:59.000]rec_num:123-128535-1045
+[01:38:59.005]ble send=180-0
+55 11 27 04 31 00 01 02 1C 00 01 01 1C 00 07 80 
+AA AB 67 4A 18 83 1F 04 7B 00 00 00 17 F6 01 00 
+15 04 89 BB A6 50 3C 66 57 3D 67 A6 07 A8 D6 39 
+94 D6 71 BA 16 DD 90 6D D3 00 00 00 00 4B 41 07 
+8E 21 35 95 7E 7D 00 85 93 AA D3 13 AD 59 B8 47 
+CD A1 D7 FD 96 6B 71 F0 4F DB 25 D7 F4 22 00 00 
+00 00 00 00 00 4B 41 01 8D 98 E6 9B CA BE 24 55 
+7F C9 90 C2 B1 87 69 5B DE A9 EB 66 6B 35 9E 09 
+80 31 82 B4 EB F9 1D A3 DE F6 1E C6 00 4B 41 00 
+8D 96 2F F4 E1 CE 03 7D 88 09 BF 06 47 59 1B B4 
+9C B6 93 A5 43 AD 2D 34 D2 FD A3 33 BA 76 B7 31 
+36 1D 47 A2 
+[01:38:59.013]ble send=180-0
+DA 4B 41 03 8D 96 19 4E E1 FA 80 63 36 87 00 7D 
+A3 DF 9F 9C 51 38 8F 73 08 31 F4 B6 2C 35 42 BD 
+2A E0 20 A2 92 F0 00 00 00 4B 41 05 8D A9 80 65 
+7E C9 B2 26 B2 DB 56 34 62 59 5C FA 35 4C 3D AE 
+0D 72 32 08 91 F6 B1 BC 22 8A 42 60 00 00 00 00 
+00 4B 41 09 8D F4 CF 6E 69 78 E6 5A 5E 0F CC DF 
+3D 56 D0 11 26 CC 2E 27 B0 63 C9 F1 4B 6C B5 40 
+00 00 00 00 00 00 00 00 00 4B 41 06 8D 96 2F 9D 
+E1 73 96 A6 DB B2 A4 98 70 11 5A F4 24 54 22 99 
+C7 8F E3 0D 8F B6 0D F3 4C 0A 80 00 00 00 00 00 
+00 4B 41 00 8D 0B B6 50 96 77 38 9C 88 16 E2 71 
+6A 3E 82 CB 
+[01:38:59.021]ble send=180-0
+63 A0 F6 41 07 16 66 A7 88 5F 08 18 19 30 34 88 
+8E 37 33 A0 8F 4B 41 03 8D 0B BC 52 A1 52 49 3F 
+38 D7 51 C0 85 19 57 6F 36 0B E7 80 78 59 96 A3 
+6C 65 F5 4D 75 43 95 59 B5 A0 00 00 00 4B 41 06 
+8E 21 36 4A 3C 3F B4 BF 17 FE A2 A4 A4 1A 08 9E 
+3E 66 E6 FA 8C CF 14 D4 60 F4 0E 26 1B AB 30 00 
+00 00 00 00 00 4B 41 06 8D 96 2C 1D 13 2A AF 40 
+EF 68 67 7E A8 3C 11 D5 4F 4A 16 23 BC 17 89 02 
+55 F1 13 E4 36 9F 4A 00 00 00 00 00 00 4B 41 06 
+39 DE 40 4B DD 7C 46 57 AC 60 D5 54 8C EA EF 74 
+46 21 55 D7 63 69 E5 C2 83 82 A3 92 05 EE 60 00 
+00 00 00 00 
+[01:38:59.028]ble send=180-0
+00 4B 41 05 82 79 67 CD 37 50 7C 7E BE E2 FB 9C 
+50 61 F7 77 59 5F DE 09 F1 BE 5C 0E 98 71 B1 F1 
+A7 98 CD C0 00 00 00 00 00 4F 67 67 53 00 00 80 
+07 2D 00 00 00 00 00 22 51 00 00 20 00 00 00 CF 
+52 05 27 6A 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 28 
+28 28 28 28 28 28 28 28 28 28 28 28 28 28 4B 41 
+08 90 19 9E 
+[01:38:59.036]ble send=180-0
+D1 47 96 94 2C E7 0A A8 81 38 36 EF 59 3A B0 34 
+88 72 63 59 1D D7 92 B8 5A F8 00 00 00 00 00 00 
+00 00 4B 41 0B 8D 96 64 F4 38 F9 83 EC 8D 91 EE 
+9E A3 C3 53 FE 8F 6E 3A AE 2F 33 FD 91 65 C0 00 
+00 00 00 00 00 00 00 00 00 00 4B 41 01 8C F5 52 
+B9 3E 3B 74 C0 4E 84 B3 C3 A6 62 88 A3 98 A0 5E 
+66 3D 21 03 5A AC B1 BC DC 78 A6 EA 71 9F B8 FC 
+20 00 4B 41 00 90 15 4D A7 42 AF 52 BD 37 6A 56 
+14 A7 29 B8 DF 62 88 68 F5 71 AD 2C F1 64 89 50 
+77 97 57 18 5B D0 E9 02 73 68 4B 41 07 39 AA B0 
+81 42 23 3D 1A AB 9C D5 E2 32 A3 5C 96 B4 F3 5C 
+6A 42 B7 79 
+[01:38:59.044]ble send=180-0
+AA 97 2A 3F 0E C1 50 00 00 00 00 00 00 00 4B 41 
+05 39 C0 F3 8E 99 91 6C 2F D0 C7 76 14 CE DD A4 
+CD 86 EE 4B EF 51 58 47 73 CB 46 50 79 8F 79 97 
+48 00 00 00 00 00 4B 41 02 8D 0B 79 10 9C 70 1B 
+8D 92 B4 13 B0 16 06 8A 2D 26 EE 18 56 B3 30 B5 
+FA 1B A2 41 15 B3 64 97 86 CD D0 E0 00 00 4B 41 
+05 39 C0 E0 7E 84 69 16 B5 D5 F1 99 B3 38 12 AA 
+CF E1 7C 12 A5 41 43 24 35 9D 9E 5D 23 B9 42 E6 
+7C 00 00 00 00 00 4B 41 06 39 C0 F3 8E DC D6 F0 
+E9 0F DE 62 76 07 54 9B D4 46 BB DF 7F BE A1 E5 
+97 98 67 20 6C 70 FB 90 00 00 00 00 00 00 4B 41 
+00 8D 0B E3 
+[01:38:59.271]ble send=30-0
+55 12 0D 00 88 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 8E 94 5A 00 C8 00 24 A5 
+[01:38:59.942]ble_rec:29
+55 10 0C 00 32 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 23 72 EA 9E 83 04 00 7C 00 00 00 31 
+[01:38:59.950]补发file_num:124
+7C 00 00 00 
+[01:38:59.960]state = BLE_FILESEND_SEND_FILE_REC
+[01:38:59.990]rec_num:124-129580-1045
+[01:38:59.995]ble send=180-0
+55 11 27 04 32 00 01 02 1C 00 01 01 1C 00 07 80 
+AA C1 79 EF B5 83 1F 04 7C 00 00 00 2C FA 01 00 
+15 04 F5 DF 64 DE AA 2E B5 1D B3 32 45 BF BE BD 
+58 4F D0 4D 5B 70 61 7D 22 C0 1E 5E 89 04 AA 66 
+FC BA B7 08 20 4B 41 07 8D BF C8 7D 86 91 8A 59 
+E9 61 86 E6 97 AC 80 AB 69 AA C8 F0 5A A5 9E C6 
+A8 61 F7 62 49 06 00 00 00 00 00 00 00 4B 41 01 
+8D 1E BD 3D 10 D6 84 4F D1 C4 3D D9 E1 98 31 52 
+31 3C E2 DA 1F 95 CF 68 28 85 2C 75 A1 35 A3 24 
+90 CB FA CC 00 4B 41 00 8D 6A 2E 76 BA D2 3A CD 
+C6 C5 85 77 94 8E 7C 67 FD FA 8A 38 D8 B3 AE BD 
+44 0A 6C 2E 
+[01:39:00.002]ble send=180-0
+F6 4D 3B F5 70 89 AA 28 B8 4B 41 03 8D 0B B4 2A 
+49 3B 1B D0 29 A0 34 0B E6 4A 79 4E 6E 83 86 FD 
+F7 07 41 FD 90 BE DA 65 54 81 F9 C2 21 E0 00 00 
+00 4B 41 00 8D 0B A4 EC 3E 96 30 CA F8 EE A8 56 
+66 59 87 03 00 44 CC F2 B3 F4 19 1F CA 9D 2F 19 
+29 18 1F 86 AE 3C 65 15 E0 4B 41 03 8D 0B 8F F5 
+06 6F FF 21 0D D1 44 7C 01 65 00 14 59 CF 84 6D 
+2E C5 A3 E3 3F B1 0E A3 9E 37 85 83 F8 2A 00 00 
+00 4B 41 05 39 C4 DB A2 A2 F5 70 A2 5C 1B 80 19 
+E2 C3 BB 63 EA AF 63 C4 35 AE 19 44 29 53 08 03 
+1B 8A A2 80 00 00 00 00 00 4B 41 08 39 AA B1 29 
+D6 C6 FE A4 
+[01:39:00.011]ble send=180-0
+52 8B 39 7F 78 0A C8 92 67 E2 D3 9F 33 ED 96 1C 
+B5 DA A4 37 80 00 00 00 00 00 00 00 00 4B 41 01 
+8C AA 34 FD 8B C0 32 41 C6 01 F8 77 70 52 AD 7E 
+63 A5 9F D1 77 95 61 EC D6 A2 3D 50 BA C8 F4 4D 
+5B 13 92 E0 00 4B 41 04 39 C0 6B 0E 8D 68 DF 85 
+13 59 F7 07 D5 6B 3B 6A 13 21 CD EE 51 CF B4 AC 
+88 76 6F A4 CD 5D 62 79 80 00 00 00 00 4B 41 07 
+39 C0 F6 C0 5B FA 5C 77 62 A2 BD 1B 87 4D 5A 59 
+E1 80 9A 8F 74 32 59 D3 88 68 A7 48 64 60 00 00 
+00 00 00 00 00 4B 41 08 8D 0B A8 D6 0F 95 86 DF 
+0E 2E 09 63 3D 32 12 E8 ED E4 52 63 1B 78 9B 89 
+4E 10 A7 43 
+[01:39:00.018]ble send=180-0
+CE 00 00 00 00 00 00 00 00 4B 41 04 39 C4 DE 5D 
+6A CD DE 15 A8 D6 71 63 7A 0E CC F0 54 79 E9 BD 
+9F BB 82 05 93 FE EB CB D2 C9 8E 0B 68 00 00 00 
+00 4B 41 02 39 C0 6B 69 AC 43 67 9D DF 82 A1 8E 
+0D 3C E1 5F 43 E5 16 AA 21 7A 3A 30 2C D0 F1 E8 
+9C B7 3B 63 D5 99 B5 00 00 4B 41 01 8D 34 FB 9F 
+D1 6D 1F F5 B2 61 F8 B3 87 04 6F DC 73 7D B1 22 
+DD 63 DA 72 79 C3 00 2A 37 62 0F 6D 43 44 3B 40 
+00 4B 41 03 8D 96 B5 DF 23 6D F2 9F 0D 90 0D 88 
+DC 6F 46 AC 6B 57 F1 3F 9A BE A5 E6 56 3D 70 D2 
+04 EE 94 9E 8A F6 00 00 00 4B 41 08 3A 91 4C B6 
+56 A5 B1 3B 
+[01:39:00.026]ble send=180-0
+15 87 D0 16 2E 51 B0 0B 6E BB 11 67 07 BC 9F 2F 
+5C 5C 8B 85 F8 00 00 00 00 00 00 00 00 4B 41 05 
+39 C0 F3 5E 25 7F F6 6E 59 C0 22 EF C6 B2 81 24 
+31 FE 82 DA E1 D1 54 71 30 0A C2 28 19 D6 0A 2E 
+00 00 00 00 00 4B 01 8D 38 17 93 BA 3B B2 71 3A 
+A9 19 27 D0 5F DD 1F 26 29 AC 8C 74 D5 DC 91 A8 
+27 EB 1A 01 FF 75 B6 83 B4 D5 D3 72 B0 4B 41 09 
+8E 08 F0 C2 FC C0 4C 89 AA E6 E5 F5 A8 5F D0 A7 
+2D A2 C9 9E 97 12 54 C6 13 9A EA 10 00 00 00 00 
+00 00 00 00 00 4B 41 05 8D 96 68 BB E9 F1 2D 4C 
+15 0C 88 71 A2 89 79 BF 85 C5 FA D5 55 E8 6B 16 
+6F 4A 78 EF 
+[01:39:00.033]ble send=180-0
+C9 1A AB 60 00 00 00 00 00 4B 41 0B 3A 95 17 8A 
+6D 51 D5 A1 62 F7 E4 78 2E 9C 14 62 5E D2 BF 84 
+A5 5C C5 05 08 D8 00 00 00 00 00 00 00 00 00 00 
+00 4B 41 0B 39 C0 6B 0F 1F 48 B4 8D F1 EB 48 16 
+1B F7 FA EF C7 38 21 D9 27 D0 D6 41 52 24 00 00 
+00 00 00 00 00 00 00 00 00 4B 41 08 39 C0 6A 46 
+5C E6 8D 2A 6E E2 F4 08 E3 99 BA E6 7D 9B 2A A8 
+C8 22 9A 29 21 A8 D6 21 80 00 00 00 00 00 00 00 
+00 4B 41 06 39 C4 DB 99 FC B1 2A C4 9D B3 5A B6 
+54 A7 01 C3 80 10 ED EE 3D D5 FE 2C 0F 9B E5 61 
+3A 9F 40 00 00 00 00 00 00 4B 41 07 39 C0 6D 17 
+27 D3 5F 9C 
+[01:39:00.206]--------------have 17 task run ----------------
+[01:39:00.207]name                      status  ID    pro     stack   CPU useage  
+
+[01:39:00.208]app_core                    R     1     15      1328    <1%
+[01:39:00.209]IDLE1                       R     3     0       225     96%
+[01:39:00.210]IDLE0                       R     2     0       225     97%
+[01:39:00.211]task_card_read              B     18    10      616     <1%
+[01:39:00.212]systimer                    B     4     14      461     8%
+[01:39:00.213]ble_send_task               B     15    14      608     <1%
+[01:39:00.214]task_user                   B     16    20      408     <1%
+[01:39:00.215]task_audio                  B     17    14      354     <1%
+[01:39:00.216]task_cfdl_run               B     20    14      313     <1%
+[01:39:00.217]btctrler                    S     9     19      536     <1%
+[01:39:00.219]btstack                     S     10    18      976     <1%
+[01:39:00.220]sys_event                   S     6     29      611     <1%
+[01:39:00.221]audio_server                S     8     16      2329    <1%
+[01:39:00.222]thread_fork_kill            S     7     30      183     <1%
+[01:39:00.223]sys_timer                   S     5     9       580     4%
+[01:39:00.224]wifi_manage_task            S     14    10      1817    <1%
+[01:39:00.225]task_ap_send                S     19    14      418     8%
+[01:39:00.226]----task status   r-run  R-ready  B-delay  S-pend  D-del---------
+[01:39:00.227][Info]: [HEAP_MEM]DLMALLOC_STATS:
+[01:39:00.228][Info]: [HEAP_MEM]total: 255660
+[01:39:00.229][Info]: [HEAP_MEM]left: 174484
+[01:39:00.301]ble send=30-0
+55 12 0D 00 89 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 94 98 5A 00 C8 00 24 B0 
+[01:39:00.992]ble_rec:29
+55 10 0C 00 33 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 7F 
+[01:39:01.000]补发file_num:267
+0B 01 00 00 
+[01:39:01.010]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:01.040]rec_num:267-279015-1045
+[01:39:01.045]ble send=180-0
+55 11 27 04 33 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:01.053]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:01.060]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:01.068]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:01.076]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:01.083]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 E2 
+[01:39:01.331]ble send=30-0
+55 12 0D 00 8A 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 9A 9C 5A 00 C8 00 24 BB 
+[01:39:02.361]ble send=30-0
+55 12 0D 00 8B 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A A0 A0 5A 00 C8 00 24 C6 
+[01:39:02.992]ble_rec:29
+55 10 0C 00 34 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 F2 
+[01:39:03.000]补发file_num:268
+0C 01 00 00 
+[01:39:03.020]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:03.050]rec_num:268-280060-1045
+[01:39:03.055]ble send=180-0
+55 11 27 04 34 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:03.063]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:03.071]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:03.078]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:03.086]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:03.094]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 37 
+[01:39:03.391]ble send=30-0
+55 12 0D 00 8C 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A A6 A4 5A 00 C8 00 24 D1 
+[01:39:03.999]POWER_NORMAL
+[01:39:04.000]charge_led_off
+[01:39:04.421]ble send=30-0
+55 12 0D 00 8D 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A AC A8 5A 00 C8 00 24 DC 
+[01:39:05.451]ble send=30-0
+55 12 0D 00 8E 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A B2 AC 5A 00 C8 00 24 E7 
+[01:39:05.543]ble_rec:29
+55 10 0C 00 35 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 23 72 EA 9E 83 04 00 7C 00 00 00 34 
+[01:39:05.550]补发file_num:124
+7C 00 00 00 
+[01:39:05.570]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:05.600]rec_num:124-129580-1045
+[01:39:05.605]ble send=180-0
+55 11 27 04 35 00 01 02 1C 00 01 01 1C 00 07 80 
+AA C1 79 EF B5 83 1F 04 7C 00 00 00 2C FA 01 00 
+15 04 F5 DF 64 DE AA 2E B5 1D B3 32 45 BF BE BD 
+58 4F D0 4D 5B 70 61 7D 22 C0 1E 5E 89 04 AA 66 
+FC BA B7 08 20 4B 41 07 8D BF C8 7D 86 91 8A 59 
+E9 61 86 E6 97 AC 80 AB 69 AA C8 F0 5A A5 9E C6 
+A8 61 F7 62 49 06 00 00 00 00 00 00 00 4B 41 01 
+8D 1E BD 3D 10 D6 84 4F D1 C4 3D D9 E1 98 31 52 
+31 3C E2 DA 1F 95 CF 68 28 85 2C 75 A1 35 A3 24 
+90 CB FA CC 00 4B 41 00 8D 6A 2E 76 BA D2 3A CD 
+C6 C5 85 77 94 8E 7C 67 FD FA 8A 38 D8 B3 AE BD 
+44 0A 6C 2E 
+[01:39:05.613]ble send=180-0
+F6 4D 3B F5 70 89 AA 28 B8 4B 41 03 8D 0B B4 2A 
+49 3B 1B D0 29 A0 34 0B E6 4A 79 4E 6E 83 86 FD 
+F7 07 41 FD 90 BE DA 65 54 81 F9 C2 21 E0 00 00 
+00 4B 41 00 8D 0B A4 EC 3E 96 30 CA F8 EE A8 56 
+66 59 87 03 00 44 CC F2 B3 F4 19 1F CA 9D 2F 19 
+29 18 1F 86 AE 3C 65 15 E0 4B 41 03 8D 0B 8F F5 
+06 6F FF 21 0D D1 44 7C 01 65 00 14 59 CF 84 6D 
+2E C5 A3 E3 3F B1 0E A3 9E 37 85 83 F8 2A 00 00 
+00 4B 41 05 39 C4 DB A2 A2 F5 70 A2 5C 1B 80 19 
+E2 C3 BB 63 EA AF 63 C4 35 AE 19 44 29 53 08 03 
+1B 8A A2 80 00 00 00 00 00 4B 41 08 39 AA B1 29 
+D6 C6 FE A4 
+[01:39:05.621]ble send=180-0
+52 8B 39 7F 78 0A C8 92 67 E2 D3 9F 33 ED 96 1C 
+B5 DA A4 37 80 00 00 00 00 00 00 00 00 4B 41 01 
+8C AA 34 FD 8B C0 32 41 C6 01 F8 77 70 52 AD 7E 
+63 A5 9F D1 77 95 61 EC D6 A2 3D 50 BA C8 F4 4D 
+5B 13 92 E0 00 4B 41 04 39 C0 6B 0E 8D 68 DF 85 
+13 59 F7 07 D5 6B 3B 6A 13 21 CD EE 51 CF B4 AC 
+88 76 6F A4 CD 5D 62 79 80 00 00 00 00 4B 41 07 
+39 C0 F6 C0 5B FA 5C 77 62 A2 BD 1B 87 4D 5A 59 
+E1 80 9A 8F 74 32 59 D3 88 68 A7 48 64 60 00 00 
+00 00 00 00 00 4B 41 08 8D 0B A8 D6 0F 95 86 DF 
+0E 2E 09 63 3D 32 12 E8 ED E4 52 63 1B 78 9B 89 
+4E 10 A7 43 
+[01:39:05.628]ble send=180-0
+CE 00 00 00 00 00 00 00 00 4B 41 04 39 C4 DE 5D 
+6A CD DE 15 A8 D6 71 63 7A 0E CC F0 54 79 E9 BD 
+9F BB 82 05 93 FE EB CB D2 C9 8E 0B 68 00 00 00 
+00 4B 41 02 39 C0 6B 69 AC 43 67 9D DF 82 A1 8E 
+0D 3C E1 5F 43 E5 16 AA 21 7A 3A 30 2C D0 F1 E8 
+9C B7 3B 63 D5 99 B5 00 00 4B 41 01 8D 34 FB 9F 
+D1 6D 1F F5 B2 61 F8 B3 87 04 6F DC 73 7D B1 22 
+DD 63 DA 72 79 C3 00 2A 37 62 0F 6D 43 44 3B 40 
+00 4B 41 03 8D 96 B5 DF 23 6D F2 9F 0D 90 0D 88 
+DC 6F 46 AC 6B 57 F1 3F 9A BE A5 E6 56 3D 70 D2 
+04 EE 94 9E 8A F6 00 00 00 4B 41 08 3A 91 4C B6 
+56 A5 B1 3B 
+[01:39:05.636]ble send=180-0
+15 87 D0 16 2E 51 B0 0B 6E BB 11 67 07 BC 9F 2F 
+5C 5C 8B 85 F8 00 00 00 00 00 00 00 00 4B 41 05 
+39 C0 F3 5E 25 7F F6 6E 59 C0 22 EF C6 B2 81 24 
+31 FE 82 DA E1 D1 54 71 30 0A C2 28 19 D6 0A 2E 
+00 00 00 00 00 4B 01 8D 38 17 93 BA 3B B2 71 3A 
+A9 19 27 D0 5F DD 1F 26 29 AC 8C 74 D5 DC 91 A8 
+27 EB 1A 01 FF 75 B6 83 B4 D5 D3 72 B0 4B 41 09 
+8E 08 F0 C2 FC C0 4C 89 AA E6 E5 F5 A8 5F D0 A7 
+2D A2 C9 9E 97 12 54 C6 13 9A EA 10 00 00 00 00 
+00 00 00 00 00 4B 41 05 8D 96 68 BB E9 F1 2D 4C 
+15 0C 88 71 A2 89 79 BF 85 C5 FA D5 55 E8 6B 16 
+6F 4A 78 EF 
+[01:39:05.645]ble send=180-0
+C9 1A AB 60 00 00 00 00 00 4B 41 0B 3A 95 17 8A 
+6D 51 D5 A1 62 F7 E4 78 2E 9C 14 62 5E D2 BF 84 
+A5 5C C5 05 08 D8 00 00 00 00 00 00 00 00 00 00 
+00 4B 41 0B 39 C0 6B 0F 1F 48 B4 8D F1 EB 48 16 
+1B F7 FA EF C7 38 21 D9 27 D0 D6 41 52 24 00 00 
+00 00 00 00 00 00 00 00 00 4B 41 08 39 C0 6A 46 
+5C E6 8D 2A 6E E2 F4 08 E3 99 BA E6 7D 9B 2A A8 
+C8 22 9A 29 21 A8 D6 21 80 00 00 00 00 00 00 00 
+00 4B 41 06 39 C4 DB 99 FC B1 2A C4 9D B3 5A B6 
+54 A7 01 C3 80 10 ED EE 3D D5 FE 2C 0F 9B E5 61 
+3A 9F 40 00 00 00 00 00 00 4B 41 07 39 C0 6D 17 
+27 D3 5F 9F 
+[01:39:06.481]ble send=30-0
+55 12 0D 00 8F 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A B8 B0 5A 00 C8 00 24 F2 
+[01:39:06.542]ble_rec:29
+55 10 0C 00 36 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 82 
+[01:39:06.550]补发file_num:267
+0B 01 00 00 
+[01:39:06.560]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:06.590]rec_num:267-279015-1045
+[01:39:06.595]ble send=180-0
+55 11 27 04 36 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:06.603]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:06.611]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:06.619]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:06.626]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:06.634]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 E5 
+[01:39:07.511]ble send=30-0
+55 12 0D 00 90 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A BE B4 5A 00 C8 00 24 FD 
+[01:39:07.542]ble_rec:29
+55 10 0C 00 37 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 F5 
+[01:39:07.550]补发file_num:268
+0C 01 00 00 
+[01:39:07.580]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:07.610]rec_num:268-280060-1045
+[01:39:07.614]ble send=180-0
+55 11 27 04 37 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:07.621]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:07.629]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:07.636]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:07.645]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:07.653]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 3A 
+[01:39:08.541]ble send=30-0
+55 12 0D 00 91 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A C4 B8 5A 00 C8 00 24 08 
+[01:39:09.571]ble send=30-0
+55 12 0D 00 92 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A CA BC 5A 00 C8 00 24 13 
+[01:39:10.092]ble_rec:29
+55 10 0C 00 38 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 84 
+[01:39:10.100]补发file_num:267
+0B 01 00 00 
+[01:39:10.130]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:10.160]rec_num:267-279015-1045
+[01:39:10.165]ble send=180-0
+55 11 27 04 38 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:10.173]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:10.182]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:10.189]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:10.198]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:10.205]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 E7 
+[01:39:10.601]ble send=30-0
+55 12 0D 00 93 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A D0 C0 5A 00 C8 00 24 1E 
+[01:39:11.142]ble_rec:29
+55 10 0C 00 39 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 F7 
+[01:39:11.150]补发file_num:268
+0C 01 00 00 
+[01:39:11.180]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:11.210]rec_num:268-280060-1045
+[01:39:11.214]ble send=180-0
+55 11 27 04 39 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:11.222]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:11.229]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:11.237]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:11.246]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:11.253]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 3C 
+[01:39:11.632]ble send=30-0
+55 12 0D 00 94 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A D6 C4 5A 00 C8 00 24 29 
+[01:39:12.662]ble send=30-0
+55 12 0D 00 95 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A DC C8 5A 00 C8 00 24 34 
+[01:39:13.642]ble_rec:29
+55 10 0C 00 3A 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 86 
+[01:39:13.650]补发file_num:267
+0B 01 00 00 
+[01:39:13.670]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:13.692]ble send=30-0
+55 12 0D 00 96 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A E2 CC 5A 00 C8 00 24 3F 
+[01:39:13.700]rec_num:267-279015-1045
+[01:39:13.706]ble send=180-0
+55 11 27 04 3A 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:13.714]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:13.721]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:13.728]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:13.736]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:13.745]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 E9 
+[01:39:14.692]ble_rec:29
+55 10 0C 00 3B 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 F9 
+[01:39:14.700]补发file_num:268
+0C 01 00 00 
+[01:39:14.720]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:14.722]ble send=30-0
+55 12 0D 00 97 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A E8 D0 5A 00 C8 00 24 4A 
+[01:39:14.750]rec_num:268-280060-1045
+[01:39:14.754]ble send=180-0
+55 11 27 04 3B 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:14.762]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:14.769]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:14.777]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:14.784]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:14.793]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 3E 
+[01:39:15.752]ble send=30-0
+55 12 0D 00 98 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A EE D4 5A 00 C8 00 24 55 
+[01:39:16.790]ble send=30-0
+55 12 0D 00 99 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A F4 D8 5A 00 C8 00 24 60 
+[01:39:17.192]ble_rec:29
+55 10 0C 00 3C 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 88 
+[01:39:17.200]补发file_num:267
+0B 01 00 00 
+[01:39:17.210]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:17.240]rec_num:267-279015-1045
+[01:39:17.246]ble send=180-0
+55 11 27 04 3C 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:17.254]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:17.262]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:17.269]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:17.277]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:17.285]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 EB 
+[01:39:17.820]ble send=30-0
+55 12 0D 00 9A 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A FA DC 5A 00 C8 00 24 6B 
+[01:39:18.242]ble_rec:29
+55 10 0C 00 3D 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 FB 
+[01:39:18.250]补发file_num:268
+0C 01 00 00 
+[01:39:18.260]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:18.290]rec_num:268-280060-1045
+[01:39:18.294]ble send=180-0
+55 11 27 04 3D 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:18.302]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:18.309]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:18.317]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:18.325]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:18.333]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 40 
+[01:39:18.850]ble send=30-0
+55 12 0D 00 9B 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 00 E1 5A 00 C8 00 24 77 
+[01:39:19.880]ble send=30-0
+55 12 0D 00 9C 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 06 E5 5A 00 C8 00 24 82 
+[01:39:20.742]ble_rec:29
+55 10 0C 00 3E 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 8A 
+[01:39:20.750]补发file_num:267
+0B 01 00 00 
+[01:39:20.780]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:20.810]rec_num:267-279015-1045
+[01:39:20.815]ble send=180-0
+55 11 27 04 3E 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:20.823]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:20.831]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:20.838]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:20.846]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:20.855]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 ED 
+[01:39:20.920]ble send=30-0
+55 12 0D 00 9D 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 0C E9 5A 00 C8 00 24 8D 
+[01:39:21.792]ble_rec:29
+55 10 0C 00 3F 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 FD 
+[01:39:21.800]补发file_num:268
+0C 01 00 00 
+[01:39:21.830]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:21.860]rec_num:268-280060-1045
+[01:39:21.864]ble send=180-0
+55 11 27 04 3F 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:21.872]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:21.879]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:21.887]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:21.895]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:21.903]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 42 
+[01:39:21.940]ble send=30-0
+55 12 0D 00 9E 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 12 ED 5A 00 C8 00 24 98 
+[01:39:22.971]ble send=30-0
+55 12 0D 00 9F 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 18 F1 5A 00 C8 00 24 A3 
+[01:39:24.001]ble send=30-0
+55 12 0D 00 A0 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 1E F5 5A 00 C8 00 24 AE 
+[01:39:24.292]ble_rec:29
+55 10 0C 00 40 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 8C 
+[01:39:24.300]补发file_num:267
+0B 01 00 00 
+[01:39:24.320]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:24.350]rec_num:267-279015-1045
+[01:39:24.355]ble send=180-0
+55 11 27 04 40 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:24.363]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:24.371]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:24.378]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:24.387]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:24.395]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 EF 
+[01:39:25.031]ble send=30-0
+55 12 0D 00 A1 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 24 F9 5A 00 C8 00 24 B9 
+[01:39:25.342]ble_rec:29
+55 10 0C 00 41 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 FF 
+[01:39:25.350]补发file_num:268
+0C 01 00 00 
+[01:39:25.370]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:25.400]rec_num:268-280060-1045
+[01:39:25.404]ble send=180-0
+55 11 27 04 41 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:25.411]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:25.419]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:25.427]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:25.435]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:25.442]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 44 
+[01:39:26.061]ble send=30-0
+55 12 0D 00 A2 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 2A FD 5A 00 C8 00 24 C4 
+[01:39:27.091]ble send=30-0
+55 12 0D 00 A3 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 30 01 5B 00 C8 00 24 D0 
+[01:39:27.842]ble_rec:29
+55 10 0C 00 42 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 8E 
+[01:39:27.850]补发file_num:267
+0B 01 00 00 
+[01:39:27.860]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:27.890]rec_num:267-279015-1045
+[01:39:27.897]ble send=180-0
+55 11 27 04 42 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:27.905]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:27.913]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:27.921]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:27.928]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:27.936]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 F1 
+[01:39:28.121]ble send=30-0
+55 12 0D 00 A4 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 36 05 5B 00 C8 00 24 DB 
+[01:39:28.892]ble_rec:29
+55 10 0C 00 43 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 01 
+[01:39:28.900]补发file_num:268
+0C 01 00 00 
+[01:39:28.910]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:28.940]rec_num:268-280060-1045
+[01:39:28.945]ble send=180-0
+55 11 27 04 43 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:28.953]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:28.960]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:28.968]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:28.976]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:28.983]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 46 
+[01:39:29.151]ble send=30-0
+55 12 0D 00 A5 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 3C 09 5B 00 C8 00 24 E6 
+[01:39:30.181]ble send=30-0
+55 12 0D 00 A6 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 42 0D 5B 00 C8 00 24 F1 
+[01:39:31.211]ble send=30-0
+55 12 0D 00 A7 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 48 11 5B 00 C8 00 24 FC 
+[01:39:31.442]ble_rec:29
+55 10 0C 00 44 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 31 80 C0 69 83 04 00 0B 01 00 00 90 
+[01:39:31.450]补发file_num:267
+0B 01 00 00 
+[01:39:31.460]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:31.490]rec_num:267-279015-1045
+[01:39:31.495]ble send=180-0
+55 11 27 04 44 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 47 93 A7 A4 83 1F 04 0B 01 00 00 E7 41 04 00 
+15 04 00 00 4B 41 07 8D 13 4F AA AF 82 AD 79 2F 
+95 39 E4 4A 75 9F 21 02 85 BC 3F D6 21 89 78 2B 
+0C 83 DB C6 F0 00 00 00 00 00 00 00 4B 41 05 3A 
+4E CB D3 C8 90 02 D3 F2 84 B6 05 41 41 C6 3C 25 
+EB 98 CA 7A 67 5D 5C 94 BE 6E D5 21 A5 54 40 00 
+00 00 00 00 4B 41 03 39 C0 6B 0F 88 06 0E 14 97 
+77 04 32 FD 6F 86 D8 B2 6A F2 51 CA D0 92 6C 56 
+43 63 C3 E9 22 6D FD 82 40 00 00 00 4B 41 04 39 
+C0 F5 61 85 2B A8 3F 06 EE 69 9E E2 D2 30 70 5A 
+A6 8A 3F 9D 
+[01:39:31.503]ble send=180-0
+F4 F6 83 F7 C8 8A C6 A9 C4 C9 AA B0 00 00 00 00 
+4B 41 02 39 C0 6A 46 5D 1A BB 16 45 64 37 F9 D6 
+0D DD A4 CF 02 77 35 67 03 5B 10 02 A8 2E 3A AD 
+33 01 2B 5D 3B DA 00 00 4B 41 07 39 C4 F1 0D 81 
+58 E1 82 27 FB FD 5F 6A 8A 97 88 EB 12 2C 6F 97 
+10 6B 3D C3 8C 20 AD FC 08 00 00 00 00 00 00 00 
+4B 41 06 39 AA B1 43 27 EA A8 9F 7B 5D 09 F2 40 
+DE 39 A2 EE 27 F8 71 5F 4E CC D4 BC CB F5 63 33 
+F5 D0 00 00 00 00 00 00 4B 41 04 39 2F 2C 4F E7 
+25 C8 8E 59 52 9B DD 9A C9 BD C9 15 A3 F7 19 E5 
+DF 17 5B 81 60 EF 67 F2 0C F1 4A F0 00 00 00 00 
+4B 41 05 39 
+[01:39:31.511]ble send=180-0
+C0 9A C7 CB 0A 1B B3 06 AC 7C 63 6B 35 FD 2A 3D 
+6D 8A 8D 3E 36 E9 EB 91 AB DB 28 BC 55 38 C0 00 
+00 00 00 00 4B 41 09 39 C0 8D 05 A4 57 2A 61 44 
+3A 6A 14 D3 8E 58 7B 0E 9B C4 9D BC 13 31 FB 69 
+77 BC 5C 00 00 00 00 00 00 00 00 00 4B 41 03 38 
+F0 23 E4 E9 F5 DF C1 54 33 2B 27 DA 0C 28 57 B4 
+32 92 19 89 34 19 45 49 FD 7E DB 1B 84 05 BD C5 
+CA 00 00 00 4B 41 04 39 0D 31 B3 E0 2C BC B1 16 
+F2 30 AF 0A 2A B5 BB CE DA AB A1 01 0E 6A 05 B5 
+86 98 0C 30 07 FC 9B 20 00 00 00 00 4B 41 07 39 
+C0 6A 46 5B A4 93 34 24 76 7A C4 A0 F7 88 4A D8 
+4F 9E 66 05 
+[01:39:31.519]ble send=180-0
+B7 06 E3 60 F4 AB B4 61 24 00 00 00 00 00 00 00 
+4B 41 06 8D 0B A8 3C 9D A8 1E EC 31 DD D6 E9 B6 
+32 F1 AF 26 02 DF 9C 11 8D 2F 45 8A 86 3E A1 10 
+2A F0 00 00 00 00 00 00 4B 41 03 8D 0B 79 0D 1A 
+E6 B3 4F 8D 67 13 C6 CE CB 7E 42 2D FE E2 A9 E6 
+8D F6 0D 2E 52 81 5C 32 6A CE F2 A5 E0 00 00 00 
+4B 41 01 8D 0B A4 E4 4B E0 35 2B 69 92 85 2B 4C 
+AE 92 49 88 49 58 69 4E BB 86 FF C1 A6 52 62 04 
+DD DC 37 9A B2 AB 1C 00 4B 01 8D 0B FD 78 BD 74 
+77 93 F1 70 2A B1 B4 CB 27 28 4B 7A 96 01 7D D3 
+27 1F 37 87 03 E1 8F 2D 93 F6 B7 CC 61 4F C3 20 
+4B 41 06 39 
+[01:39:31.527]ble send=180-0
+AA B0 87 16 18 A1 18 C4 B6 9D DA EA 80 C1 18 AC 
+4C C6 03 31 A7 D3 CC 30 CE A0 60 FF 31 60 00 00 
+00 00 00 00 4B 41 01 8C 81 3D 16 4F 29 D0 5F EB 
+47 F4 4C DE E2 06 DE 2B 70 5E B3 0F 81 2D D7 BB 
+1A 5C 3C 88 23 7F 0D 8C 80 E8 F8 00 4B 41 09 8D 
+AD 58 6B AB 30 6F B6 D7 D3 F0 17 84 E7 86 28 6E 
+AF 97 76 EB FA 2C C3 A0 DF EB E0 00 00 00 00 00 
+00 00 00 00 4B 01 8D 88 12 F6 C6 40 6D CA 13 0F 
+AC 27 F6 E2 76 13 F6 EA 3B 12 6B DC 6C E1 77 9B 
+E1 93 B4 23 83 86 F9 9A E8 16 16 F8 4B 01 8D 1E 
+D6 A4 3A 0B 5F 32 D2 49 FA 65 BB 85 6C 79 84 D1 
+0B 90 26 67 
+[01:39:31.534]ble send=180-0
+B7 01 85 55 58 05 27 32 20 2F B2 C5 79 C2 4F 7A 
+4B 01 8D 96 BD 16 63 0B 7D 1D 65 0B 8C 1D 33 88 
+A8 74 19 41 F4 84 BE E3 37 DB 42 F6 74 92 FA 42 
+05 52 27 7B 5E DB 10 FC 4B 01 8D 96 64 CC 7E 70 
+9B 9B 7E ED 95 A9 E5 16 EE 81 F4 38 C6 7B 0B BF 
+96 AF E7 0A 68 6D F9 9A 40 C8 60 20 90 88 C7 98 
+48 8D 96 B3 B9 2B 7D 79 AB E0 B6 D4 04 86 AD 4C 
+70 29 68 A0 65 F9 8D 33 61 59 BC D6 55 36 AB 3B 
+A1 25 65 D8 C0 A2 48 78 4B 41 02 8D 96 BB B7 7F 
+A0 5F 79 26 2D 33 E1 13 28 11 13 0B FC 6A A8 2A 
+FD 99 27 4C D8 27 4F 83 CE B9 9A 36 62 40 00 00 
+4B 41 03 F3 
+[01:39:32.241]ble send=30-0
+55 12 0D 00 A8 16 01 02 1C 00 00 00 00 00 00 00 
+00 FD 04 00 01 0A 4E 15 5B 00 C8 00 24 07 
+[01:39:32.442]ble_rec:29
+55 10 0C 00 45 00 01 01 1C 00 01 02 1C 00 07 80 
+AA 88 B8 17 F4 83 04 00 0C 01 00 00 03 
+[01:39:32.450]补发file_num:268
+0C 01 00 00 
+[01:39:32.480]state = BLE_FILESEND_SEND_FILE_REC
+[01:39:32.510]rec_num:268-280060-1045
+[01:39:32.513]ble send=180-0
+55 11 27 04 45 00 01 02 1C 00 01 01 1C 00 07 80 
+AA 5D 99 6D E5 83 1F 04 0C 01 00 00 FC 45 04 00 
+15 04 8E 4A 89 6D F0 65 D3 68 22 F2 F7 1A E8 8C 
+3A 6C 66 9B 45 93 A1 58 31 70 A7 23 D7 0F B0 3C 
+D2 AC AD 40 00 00 00 4B 41 02 8E 1B 47 08 8B 96 
+84 8B 76 C2 AE 8A 03 5E 7B 03 4D 8A C7 01 57 A4 
+0D 48 B1 39 0D 27 1D 9F EA A2 89 D9 30 00 00 4B 
+41 04 8E 4A 2C AF EF 2D DD 03 39 8B 40 A7 D8 6A 
+C9 5A C7 B9 CE D4 6D 64 6B 18 1A 4E 86 EE 0A C5 
+A2 5B 46 00 00 00 00 4B 01 8E B3 4C A4 27 31 A6 
+06 C9 E7 38 B1 56 E2 DA 89 A6 41 51 D6 74 A6 88 
+E8 BB A5 57 
+[01:39:32.521]ble send=180-0
+2E 19 C7 25 40 3B 0B 6E F8 CF 80 4B 41 05 8D F4 
+67 7C A6 C7 EC 71 5E 8E C1 F1 0A 91 21 33 23 56 
+4E C4 9E 9C 35 6C E1 E7 37 F3 68 E4 09 40 00 00 
+00 00 00 4B 41 02 8D BF C9 6D 94 54 84 41 84 0B 
+D7 15 69 E6 DF 27 8F 93 A9 C4 F5 E7 45 10 16 2F 
+61 ED 2E 70 2A D9 23 B7 E0 00 00 48 8E 21 7B DF 
+1A A5 26 32 4A CE 13 0B 40 23 AC E8 94 10 93 A0 
+DC F6 5C 72 07 9E 5B 2C 76 08 88 7D 26 64 B3 C7 
+5D FE E0 48 8E 21 7B B8 DD FC BB 5E 43 2D FD 22 
+37 AA 3F E6 96 EC 99 6F EC 25 B0 13 C7 D3 C8 FD 
+C0 12 42 CD CD 45 9C 53 3F 1D 1C 4B 41 01 8D 96 
+BF 7C E8 4E 
+[01:39:32.528]ble send=180-0
+49 2A 66 8E 4B B0 8C 0D 48 ED 24 79 41 32 23 C4 
+30 12 16 68 08 FA F3 C0 80 6D 3D 43 D5 B8 00 4B 
+41 02 8D 7D A7 1E AA F5 6B 35 EA 83 09 38 57 9A 
+72 3D CD CB D6 35 A4 06 C4 40 CC F4 8B FE 75 EF 
+C0 09 CB 63 80 00 00 48 8D 0B F5 C8 CD 50 CA 32 
+94 8B EA 65 A4 B7 1B AE C2 BD 01 6B 3F 77 5F 57 
+90 7F 2F DC FB BD B1 E3 BC 03 13 8A A0 E5 80 4B 
+41 07 8E 4A 89 E1 2E 6A C0 B5 79 8B E1 DF 97 BD 
+DF 58 B9 3E B6 01 54 F8 6D 4C 70 DF CA 42 FF 9A 
+00 00 00 00 00 00 00 4B 41 00 8D F4 F1 08 8D 82 
+E4 72 E0 E6 41 D6 A2 01 1B C0 46 71 EA 70 C0 E9 
+A1 74 32 91 
+[01:39:32.536]ble send=180-0
+C3 C4 97 B5 C6 39 9D 8A B1 9F 98 4B 41 03 8D 96 
+74 0A 01 90 83 47 F7 8F EF E9 B8 48 DD C8 AD 43 
+A8 79 6A F6 5C 41 16 26 D2 E8 E8 96 E1 D8 0F 80 
+00 00 00 4B 41 05 8D 8D 21 0D 2D 2E F1 26 46 A0 
+AC 7D 5C 18 70 FD 93 AB 85 30 99 76 18 9D B8 44 
+94 5D 9F A1 0A 80 00 00 00 00 00 4B 41 07 8D 96 
+68 3C 85 47 85 57 7C 68 31 3B 6E 90 51 DD 44 AF 
+6E 2E BD EA 2B CD C1 22 CB 7B C9 80 00 00 00 00 
+00 00 00 4B 41 01 8D 96 68 81 A8 1C 13 C6 83 85 
+B9 48 D5 61 21 1D 3F AD 5F 19 03 04 20 15 FD 2C 
+E1 F2 E4 F2 A3 BB 55 E4 0F 9C 00 4B 41 03 39 C4 
+DB 9E 22 AB 
+[01:39:32.545]ble send=180-0
+8E 62 25 2C 4E 5D AB 2A 39 DD AB 84 9A 0D 40 2F 
+A7 BD 86 C9 B3 7A 4C 2A 23 B6 16 80 00 00 00 4B 
+41 00 39 CC 6F D3 3D 04 B5 1F 26 B3 50 35 1B 4B 
+16 98 2B 90 B7 B5 D4 8D 28 BC E5 66 2D 36 9F DB 
+85 F6 B0 97 51 5E 40 4B 41 06 8D 96 68 41 6E 09 
+38 A1 BA 15 46 D8 7F EC 2F 0C FC 72 8D 62 7F 46 
+BE C6 DA 4B 61 AC 39 34 C0 00 00 00 00 00 00 4B 
+41 09 8D 96 B5 DA 3C 82 21 8A 70 95 E9 21 97 97 
+A6 6B 6C 01 1C 6E A5 BF 81 89 CC 1E 42 40 00 00 
+00 00 00 00 00 00 00 4B 41 06 8E AC 33 B7 4E 12 
+6E FA 57 D3 7C EF 26 A0 B4 D5 1A 3A 27 8A AE 31 
+5E 64 E1 45 
+[01:39:32.553]ble send=180-0
+14 8B 8E 6E 30 00 00 00 00 00 00 4B 41 01 8E 21 
+97 F4 19 5E EB C5 31 75 17 2B 44 BF BD 61 46 3A 
+57 95 11 51 AB F8 0D 2F 42 4F AF D6 7F B3 2C C7 
+A1 8F 00 4B 41 05 8E AC 57 F3 11 D1 6C D1 89 22 
+33 05 99 DE B3 7E 14 54 D2 F7 CF E4 58 54 50 56 
+23 98 C3 05 AD 80 00 00 00 00 00 4B 41 01 8E 80 
+25 E2 5D E8 80 42 19 3D 1D 4D C5 EC A9 CE 2C 22 
+10 B4 81 A4 34 79 F9 C2 01 63 C2 04 7C FB C5 21 
+EE 98 00 4B 41 02 8E 21 74 E0 6E 3C 66 4A 59 8F 
+CE D8 FC 55 53 CA 8D 85 7D CB 14 53 0A CE CC FD 
+5D 81 94 30 DF 79 FA 8E 81 00 00 4B 01 8E 48 26 
+3C 53 C6 48 还是少了2包    

@@ -1,0 +1,1182 @@
+[BLEFileTransfer] 请求文件信息, timestamp: 1766649039 ( 20251225_155039 ) at utils/bleFileTransfer.js:390
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 4f 72 e8 ce 81 04 00 cf ec 4c 69 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 13 00 01 01 1c 00 01 02 1c 00 07 80 aa 4f 72 e8 ce 81 04 00 cf ec 4c 69 5e at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=32, 数据长度=49 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 129, dataLen: 24, data: Uint8Array(24), checksum: 3325259635, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到命令: 0x81 dataLen: 24 at utils/bleFileTransfer.js:611
+uni.api.esm.js:502 [BLEFileTransfer] MD5 原始字节: 51 58 ca a5 56 d1 08 ed 1d 79 2a b1 2e d0 19 bb at utils/bleFileTransfer.js:714
+uni.api.esm.js:502 [BLEFileTransfer] MD5 作为ASCII: QXÊ¥VÑíy*±.Ð» at utils/bleFileTransfer.js:715
+uni.api.esm.js:502 [BLEFileTransfer] MD5 格式: 16字节二进制 at utils/bleFileTransfer.js:735
+uni.api.esm.js:502 [BLEFileTransfer] 文件信息: at utils/bleFileTransfer.js:753
+uni.api.esm.js:502   MD5: 5158caa556d108ed1d792ab12ed019bb at utils/bleFileTransfer.js:754
+uni.api.esm.js:502   文件大小: 442899 bytes ( 432.52 KB) at utils/bleFileTransfer.js:755
+uni.api.esm.js:502   设备返回包数: 423 , 实际总包数: 424 at utils/bleFileTransfer.js:756
+uni.api.esm.js:502 [BLEManager] 收到文件信息: {md5: "5158caa556d108ed1d792ab12ed019bb", fileSize: 442899, totalPackets: 424, packetSize: 1045} at utils/bleManager.js:166
+uni.api.esm.js:502 [BLEFileTransfer] 开始传输文件, timestamp: 1766649039 startSeq: 0 fileSize: 442899 totalPackets: 424 at utils/bleFileTransfer.js:438
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 95 3b e3 dc 82 08 00 cf ec 4c 69 00 00 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 10 00 14 00 01 01 1c 00 01 02 1c 00 07 80 aa 95 3b e3 dc 82 08 00 cf ec 4c 69 00 00 00 00 80 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3953991662, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到数据包 #0, offset: 0 , len: 1045 at utils/bleFileTransfer.js:799
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3578381198, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1939201334, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 224899531, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3971202105, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3346879490, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3581404122, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3185185421, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 782134703, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 822131258, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1870905033, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2826432157, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 844551066, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1913377067, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1963971027, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 389405218, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1994690443, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1903378765, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2618221564, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 442711740, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 506204694, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 86937935, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 321236436, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2500384103, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2682591412, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 586530571, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2906761021, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2426904368, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1912955033, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 878403841, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 865592660, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1501523961, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2710902601, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 837598562, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1799153400, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1715109081, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 455625774, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 682579050, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2998614646, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3459362320, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2353639170, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2792917924, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4099607843, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1481056113, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2798895813, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2540324002, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3504691066, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3446666572, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1027086420, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3312363059, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2284510981, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2295000236, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2447671105, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3205885222, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1478526821, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 938181337, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2438865608, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3399311891, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 713109303, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 113432421, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2694380814, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1049650549, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4137696712, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 179942698, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4266577294, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2985625946, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 320935789, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3823261195, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4279142014, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2879366654, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3636792497, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4062165177, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 506845375, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 486575287, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1186098553, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1146919836, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2917792364, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3440384151, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 980957162, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1588304387, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4290586861, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1543849483, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1297404131, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3563019879, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=95, 实际=94 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4316458, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3286871542, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1756877949, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 125063902, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2837213913, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2019360, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 896500075, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2747576661, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1993488509, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 200464986, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2279668160, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2151715849, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2306077177, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3698223312, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 550830664, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到数据包 #100, offset: 104500 , len: 1045 at utils/bleFileTransfer.js:799
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1791313134, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3035240528, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3899728235, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2818769322, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1774254, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3268959394, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 5258896, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 965199051, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3269958795, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3334425096, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 93239721, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3578787193, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1860615761, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3142426180, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1711018993, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1403023966, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1084094060, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1892524636, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 23905363, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2927815579, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 762861923, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2131463790, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1648499293, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3488023607, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 123020545, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3543358717, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3887134259, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 764609243, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2514594549, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1458377296, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2686064593, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 300519319, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2988374109, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3570414042, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3967134489, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1023558136, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 400965066, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2196265339, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 115655721, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1166512185, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 943160655, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 172644984, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2657933057, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2608208776, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1750933277, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3787866237, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2545831769, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 616920638, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3052288404, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3996930065, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=5e, 实际=9b at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3083415582, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 215364229, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1946316446, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 875627344, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2101943845, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 73950204, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1592243438, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 941927226, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 131768235, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1882046385, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1110022794, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2535385214, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1372658214, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1951775663, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 394314804, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1608001702, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 922583002, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2306888887, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 256480595, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 183583271, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3901895396, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 255782241, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2926313318, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2986004510, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3332907094, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1675416116, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 579986125, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=ed, 实际=f1 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1604339291, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 200691325, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3731716131, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 786968869, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3884932122, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4134502571, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3407380637, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1289151547, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1543799483, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3894712710, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4025930105, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3533138095, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4286456240, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 750518511, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1150535037, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1425253218, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3579849217, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3842549003, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3432839993, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到数据包 #200, offset: 209000 , len: 1045 at utils/bleFileTransfer.js:799
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4006476902, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3100343530, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 534083628, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3441872412, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1813988824, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 238110712, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3072787225, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1156811969, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 143812154, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3577784379, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3689297615, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3383134889, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2499166415, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2491703813, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2578033836, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2688559310, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 157058876, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3395187015, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1718767293, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3898514462, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 12277829, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 128603701, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1693986949, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3893223731, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2133308021, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1922491094, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3268614526, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1180224082, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3650002990, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3663177107, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3486797306, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 127501056, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 738487955, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1217048335, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1670300460, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3446069967, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 71652981, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1779193104, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2519835489, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3538120510, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 230067869, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2518479290, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2709148045, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 246796266, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2917883691, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4050391089, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3973535856, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2875304080, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2590874854, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3245682602, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 479196512, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2144733314, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 795449314, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 267312897, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2374683997, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3846951714, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1769972257, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3140743435, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 180523173, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2702001511, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2534531335, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3837134499, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4100865959, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 552398198, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2660493463, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 221669064, checksumValid: true} at utils/bleFileTransfer.js:606
+2uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=a6, 实际=57 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3602859711, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2266363461, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1158654478, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1981897894, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1891896355, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 495020419, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3349466329, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4155322926, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1086591323, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1123733665, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 892291041, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2533884627, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3377850606, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2965191442, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 372723005, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 982274092, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] ⚠️ CRC32 校验失败! at utils/bleFileTransfer.js:347
+__f__ @ uni.api.esm.js:502
+value @ bleFileTransfer.js:347
+value @ bleFileTransfer.js:571
+value @ bleFileTransfer.js:495
+value @ bleManager.js:225
+(anonymous) @ bleManager.js:134
+value @ cfdlink.js:1285
+value @ cfdlink.js:1191
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502   期望 CRC: 5e12831d at utils/bleFileTransfer.js:348
+__f__ @ uni.api.esm.js:502
+value @ bleFileTransfer.js:348
+value @ bleFileTransfer.js:571
+value @ bleFileTransfer.js:495
+value @ bleManager.js:225
+(anonymous) @ bleManager.js:134
+value @ cfdlink.js:1285
+value @ cfdlink.js:1191
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502   计算 CRC: 55191ff8 at utils/bleFileTransfer.js:349
+__f__ @ uni.api.esm.js:502
+value @ bleFileTransfer.js:349
+value @ bleFileTransfer.js:571
+value @ bleFileTransfer.js:495
+value @ bleManager.js:225
+(anonymous) @ bleManager.js:134
+value @ cfdlink.js:1285
+value @ cfdlink.js:1191
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502   命令: 0x82 数据长度: 1055 at utils/bleFileTransfer.js:350
+__f__ @ uni.api.esm.js:502
+value @ bleFileTransfer.js:350
+value @ bleFileTransfer.js:571
+value @ bleFileTransfer.js:495
+value @ bleManager.js:225
+(anonymous) @ bleManager.js:134
+value @ cfdlink.js:1285
+value @ cfdlink.js:1191
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1578271517, checksumValid: false} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x00b4, 帧长=1396, 期望校验=29, 实际=36 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4199756000, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3088590100, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3707383666, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 299796318, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 799698736, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3770686580, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3298671474, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1189142392, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4081750578, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1907159087, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 722590700, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3686121159, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2188116311, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到数据包 #300, offset: 313500 , len: 1045 at utils/bleFileTransfer.js:799
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2395768074, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 492434265, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=31, 实际=96 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 861185252, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2124881866, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3841041656, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1550184706, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 49694256, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=3f, 实际=45 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4097003466, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2098147069, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 728732925, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2399681905, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2688345517, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 276075784, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1554228925, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1109163269, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3142937321, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4103621691, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3341826100, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 974782559, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3797050931, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1817150786, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1204433878, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4003150958, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=d2, 实际=35 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2871617579, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 362929849, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3372262173, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1456003874, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3737971893, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4190006202, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1905727359, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2559174638, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4059640324, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3760728951, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2068016168, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 649939023, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2858787274, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 401138210, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1280507019, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2308063154, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 713226095, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 776270735, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3264498001, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1882384279, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4214732495, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3556642631, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2329098372, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2172924383, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3095610578, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3200789481, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3505292058, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 994452679, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2733348438, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3959456193, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3453969850, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2823925383, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3084094198, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3526455315, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=a9, 实际=ad at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2880193188, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1500868186, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1255602858, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1210152848, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3364661050, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 30418160, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 189429006, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2725650314, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1718376833, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1579550434, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4150507605, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 549628254, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1407357339, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2275117683, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1766802649, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2864587579, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 671521161, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 202102703, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 987154633, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1475434309, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3611892188, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3925561909, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3359258629, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3998672738, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3055575721, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3371514014, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3207058705, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2102177984, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4287225479, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1475165706, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3729963196, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 781977525, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=2f, 实际=4b at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] ⚠️ CRC32 校验失败! at utils/bleFileTransfer.js:347
+__f__ @ uni.api.esm.js:502
+value @ bleFileTransfer.js:347
+value @ bleFileTransfer.js:571
+value @ bleFileTransfer.js:495
+value @ bleManager.js:225
+(anonymous) @ bleManager.js:134
+value @ cfdlink.js:1285
+value @ cfdlink.js:1191
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502   期望 CRC: d23f3763 at utils/bleFileTransfer.js:348
+__f__ @ uni.api.esm.js:502
+value @ bleFileTransfer.js:348
+value @ bleFileTransfer.js:571
+value @ bleFileTransfer.js:495
+value @ bleManager.js:225
+(anonymous) @ bleManager.js:134
+value @ cfdlink.js:1285
+value @ cfdlink.js:1191
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502   计算 CRC: 7233f1f5 at utils/bleFileTransfer.js:349
+__f__ @ uni.api.esm.js:502
+value @ bleFileTransfer.js:349
+value @ bleFileTransfer.js:571
+value @ bleFileTransfer.js:495
+value @ bleManager.js:225
+(anonymous) @ bleManager.js:134
+value @ cfdlink.js:1285
+value @ cfdlink.js:1191
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502   命令: 0x82 数据长度: 1055 at utils/bleFileTransfer.js:350
+__f__ @ uni.api.esm.js:502
+value @ bleFileTransfer.js:350
+value @ bleFileTransfer.js:571
+value @ bleFileTransfer.js:495
+value @ bleManager.js:225
+(anonymous) @ bleManager.js:134
+value @ cfdlink.js:1285
+value @ cfdlink.js:1191
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3527358307, checksumValid: false} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2837044072, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2669428428, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1309584196, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 164423544, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 449193767, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 970391772, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3933320464, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1220192951, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1707351779, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4083484342, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2665871756, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 4226758115, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3404990457, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 2209334009, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3248643482, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 995935398, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3927088822, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1913710620, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 919014266, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 1239235133, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 packet {cmd: 130, dataLen: 1055, data: Uint8Array(1055), checksum: 3488938599, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=52, 实际=3b at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=12, 数据长度=29 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 132, dataLen: 4, data: Uint8Array(4), checksum: 2630901224, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到命令: 0x84 dataLen: 4 at utils/bleFileTransfer.js:611
+uni.api.esm.js:502 [BLEFileTransfer] 设备通知传输完成, timestamp: 1766649039 at utils/bleFileTransfer.js:864
+uni.api.esm.js:502 [BLEFileTransfer] 丢包检测: 设备totalPackets= 424 , 最大包序号= 421 , 实际总包数= 424 at utils/bleFileTransfer.js:881
+uni.api.esm.js:502 [BLEFileTransfer] 检测到丢包: 22 个 at utils/bleFileTransfer.js:891
+uni.api.esm.js:502 [BLEFileTransfer] 丢失的包序号: (20) [84, 85, 151, 152, 180, 181, 267, 268, 286, 287, 303, 304, 310, 311, 328, 329, 364, 365, 398, 400] at utils/bleFileTransfer.js:892
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 22 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 84 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa f2 f5 6c fb 83 04 00 54 00 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 15 00 01 01 1c 00 01 02 1c 00 07 80 aa f2 f5 6c fb 83 04 00 54 00 00 00 1d at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 4015982987, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 84 offset= 87780 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 4015982987, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 84 offset= 87780 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 85 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 97 92 d0 43 83 04 00 55 00 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 16 00 01 01 1c 00 01 02 1c 00 07 80 aa 97 92 d0 43 83 04 00 55 00 00 00 0d at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 1886177603, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 85 offset= 88825 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 151 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 1a b4 94 9f 83 04 00 97 00 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 17 00 01 01 1c 00 01 02 1c 00 07 80 aa 1a b4 94 9f 83 04 00 97 00 00 00 15 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 3509892251, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 151 offset= 157795 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 已请求 3 / 22 个包，等待设备响应... at utils/bleFileTransfer.js:931
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 152 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 4c a4 f7 c7 83 04 00 98 00 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 18 00 01 01 1c 00 01 02 1c 00 07 80 aa 4c a4 f7 c7 83 04 00 98 00 00 00 c4 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 2547608529, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 152 offset= 158840 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 180 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa ca b4 13 2d 83 04 00 b4 00 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 19 00 01 01 1c 00 01 02 1c 00 07 80 aa ca b4 13 2d 83 04 00 b4 00 00 00 f1 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 946953468, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 180 offset= 188100 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 181 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa af d3 af 95 83 04 00 b5 00 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 1a 00 01 01 1c 00 01 02 1c 00 07 80 aa af d3 af 95 83 04 00 b5 00 00 00 fb at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 747509443, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 181 offset= 189145 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 已请求 6 / 22 个包，等待设备响应... at utils/bleFileTransfer.js:931
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 1b 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 67 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 1c 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 da at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=66, 实际=57 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 286 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 9c 27 07 0e 83 04 00 1e 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 1d 00 01 01 1c 00 01 02 1c 00 07 80 aa 9c 27 07 0e 83 04 00 1e 01 00 00 7a at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 4128401906, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 286 offset= 298870 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 已请求 9 / 22 个包，等待设备响应... at utils/bleFileTransfer.js:931
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 287 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa f9 40 bb b6 83 04 00 1f 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 1e 00 01 01 1c 00 01 02 1c 00 07 80 aa f9 40 bb b6 83 04 00 1f 01 00 00 4e at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 527175326, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 287 offset= 299915 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 303 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 58 b8 90 46 83 04 00 2f 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 1f 00 01 01 1c 00 01 02 1c 00 07 80 aa 58 b8 90 46 83 04 00 2f 01 00 00 9b at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 2194146103, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 303 offset= 316635 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 304 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 91 ff ea 4e 83 04 00 30 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 20 00 01 01 1c 00 01 02 1c 00 07 80 aa 91 ff ea 4e 83 04 00 30 01 00 00 7f at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 2665215964, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 304 offset= 317680 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 已请求 12 / 22 个包，等待设备响应... at utils/bleFileTransfer.js:931
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 310 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 4d a0 81 6b 83 04 00 36 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 21 00 01 01 1c 00 01 02 1c 00 07 80 aa 4d a0 81 6b 83 04 00 36 01 00 00 97 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 937934737, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 310 offset= 323950 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 311 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 28 c7 3d d3 83 04 00 37 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 22 00 01 01 1c 00 01 02 1c 00 07 80 aa 28 c7 3d d3 83 04 00 37 01 00 00 bf at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 793703771, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 311 offset= 324995 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 328 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa e2 77 61 e0 83 04 00 48 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 23 00 01 01 1c 00 01 02 1c 00 07 80 aa e2 77 61 e0 83 04 00 48 01 00 00 6c at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 3643785481, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 328 offset= 342760 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 已请求 15 / 22 个包，等待设备响应... at utils/bleFileTransfer.js:931
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 329 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 87 10 dd 58 83 04 00 49 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 24 00 01 01 1c 00 01 02 1c 00 07 80 aa 87 10 dd 58 83 04 00 49 01 00 00 a0 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 1581281592, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 329 offset= 343805 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 364 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 8b 4f 31 cf 83 04 00 6c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 25 00 01 01 1c 00 01 02 1c 00 07 80 aa 8b 4f 31 cf 83 04 00 6c 01 00 00 d2 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 2810888396, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 364 offset= 380380 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 365 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa ee 28 8d 77 83 04 00 6d 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 26 00 01 01 1c 00 01 02 1c 00 07 80 aa ee 28 8d 77 83 04 00 6d 01 00 00 14 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 4083721189, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 365 offset= 381425 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 已请求 18 / 22 个包，等待设备响应... at utils/bleFileTransfer.js:931
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 398 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 38 c6 47 b3 83 04 00 8e 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 27 00 01 01 1c 00 01 02 1c 00 07 80 aa 38 c6 47 b3 83 04 00 8e 01 00 00 14 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 1546292102, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 398 offset= 415910 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 400 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 94 e6 81 03 83 04 00 90 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 28 00 01 01 1c 00 01 02 1c 00 07 80 aa 94 e6 81 03 83 04 00 90 01 00 00 1d at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 1860348076, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 400 offset= 418000 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 收到数据包 #400, offset: 418000 , len: 1045 at utils/bleFileTransfer.js:799
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 422 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa e9 41 c1 d6 83 04 00 a6 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 29 00 01 01 1c 00 01 02 1c 00 07 80 aa e9 41 c1 d6 83 04 00 a6 01 00 00 f7 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 1055, data: Uint8Array(1055), checksum: 2730414599, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 422 offset= 440990 len= 1045 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 已请求 21 / 22 个包，等待设备响应... at utils/bleFileTransfer.js:931
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 423 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 8c 26 7d 6e 83 04 00 a7 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 2a 00 01 01 1c 00 01 02 1c 00 07 80 aa 8c 26 7d 6e 83 04 00 a7 01 00 00 d5 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=882, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 packet {cmd: 131, dataLen: 874, data: Uint8Array(874), checksum: 3110486147, checksumValid: true} at utils/bleFileTransfer.js:606
+uni.api.esm.js:502 [BLEFileTransfer] 收到补发包: seq= 423 offset= 442035 len= 864 at utils/bleFileTransfer.js:850
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:937
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:997
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 1 / 3 次) at utils/bleFileTransfer.js:1003
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 2b 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 77 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 2c 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 ea at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=96, 实际=57 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:937
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:997
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 2 / 3 次) at utils/bleFileTransfer.js:1003
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 2d 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 79 at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 2e 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 ec at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=7, 实际=0 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:937
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:997
+uni.api.esm.js:502 [BLEFileTransfer] 自动重试请求缺失包 (第 3 / 3 次) at utils/bleFileTransfer.js:1003
+uni.api.esm.js:502 [BLEFileTransfer] 开始请求补发 2 个包 at utils/bleFileTransfer.js:914
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 267 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 31 80 c0 69 83 04 00 0b 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 2f 00 01 01 1c 00 01 02 1c 00 07 80 aa 31 80 c0 69 83 04 00 0b 01 00 00 7b at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [BLEFileTransfer] 请求补发包: 268 at utils/bleFileTransfer.js:454
+uni.api.esm.js:502 [BLEManager] 发送私有文件数据到设备: Proxy(Object) {chid: 1, vid: 2, pid: 28} at utils/bleManager.js:264
+uni.api.esm.js:502 [BLEManager] 私有数据: aa 88 b8 17 f4 83 04 00 0c 01 00 00 at utils/bleManager.js:265
+uni.api.esm.js:502 发送CFDLink消息: 55 10 0c 00 30 00 01 01 1c 00 01 02 1c 00 07 80 aa 88 b8 17 f4 83 04 00 0c 01 00 00 ee at utils/bleManager.js:852
+uni.api.esm.js:502 [BLEManager] <<<收到0x8007消息>>> 帧长=1063, 数据长度=180 at utils/bleManager.js:760
+uni.api.esm.js:502 [CFDLink] 校验错误! MSID=0x8007, 帧长=1063, 期望校验=a2, 实际=57 at utils/cfdlink.js:1196
+__f__ @ uni.api.esm.js:502
+value @ cfdlink.js:1196
+value @ bleManager.js:782
+(anonymous) @ bleManager.js:732
+categoryValue.r.key.indexOf.DSe.has.e.<computed> @ WAServiceMainContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+_emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+emit @ WAServiceMainContext.js:1
+subscribeHandler @ WAServiceMainContext.js:1
+ret.subscribeHandler
+uni.api.esm.js:502 [BLEFileTransfer] 补发请求完成，等待数据... at utils/bleFileTransfer.js:937
+uni.api.esm.js:502 [BLEFileTransfer] 补发数据接收停滞，还缺 2 个包: (2) [267, 268] at utils/bleFileTransfer.js:997
+uni.api.esm.js:502 [BLEFileTransfer] 重试次数已用完 ( 3 / 3 )，停止重试 at utils/bleFileTransfer.js:1012
+uni.api.esm.js:502 [BLEFileTransfer] 缺失的包: (2) [267, 268] at utils/bleFileTransfer.js:1013
+uni.api.esm.js:502 [BLEManager] 文件传输错误: {code: "RESEND_FAILED", message: "补发失败，仍有 2 个包未收到", missingPackets: Array(2)} at utils/bleManager.js:183
+__f__ @ uni.api.esm.js:502
+onError @ bleManager.js:183
+(anonymous) @ bleFileTransfer.js:1019
+s @ app-service.js:1340
+(anonymous) @ app-service.js:1340
+(anonymous) @ app-service.js:1340
+asyncGeneratorStep @ app-service.js:1295
+c @ app-service.js:1295
+(anonymous) @ app-service.js:1295
+(anonymous) @ app-service.js:1295
+f @ WASubContext.js:1
+(anonymous) @ WASubContext.js:1
+(anonymous) @ WASubContext.js:1
+(anonymous) @ WASubContext.js:1
+p @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ WAServiceMainContext.js:1
+(anonymous) @ VM75:363
+listOnTimeout @ node:internal/timers:568
+processTimers @ node:internal/timers:511
